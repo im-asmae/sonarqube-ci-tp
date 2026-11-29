@@ -34,8 +34,6 @@ def loyalty_discount(subtotal, points):
 
 
 def final_amount(subtotal, points=0, express=False):
-    # debug_amount = subtotal * 2
-
     if subtotal > 0 :
         discount = loyalty_discount(subtotal, points)
     else:
